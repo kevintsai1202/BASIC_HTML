@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>公司人員帳號清單</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>公司人員帳號清單</h1>
+      <p class="lead">這是示範資料，由 JavaScript 動態產生。</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="search" type="search" placeholder="搜尋姓名、帳號或部門...">
+      <select id="departmentFilter">
+        <option value="">全部部門</option>
+      </select>
+      <button id="refreshBtn">重新產生資料</button>
+    </section>
+
+    <section class="table-wrap">
+      <table id="accountsTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>姓名</th>
+            <th>帳號</th>
+            <th>電子信箱</th>
+            <th>部門</th>
+            <th>職位</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- JS 會填入資料 -->
+        </tbody>
+      </table>
+      <div id="emptyState" class="empty" hidden>沒有符合條件的資料</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">範例頁面 • 由本機產生示範資料</div>
+  </footer>
+
+  
+</body>
+</html>
